@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CtStore - Examen Programación Web</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+  }
+
+  header, section, article, footer {
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  header {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+  }
+
+  section {
+    background: #e0e0e0;
+  }
+
+  article:first-of-type {
+    background: #2196F3;
+    color: white;
+  }
+
+  article:nth-of-type(2) {
+    background-image: url('https://picsum.photos/800/300');
+    background-size: cover;
+    background-position: center;
+    color: white;
+  }
+
+  .enlaces {
+    background: #ff9800;
+    color: white;
+  }
+
+  .enlaces a {
+    color: white;
+    display: block;
+    margin: 3px 0;
+  }
+
+  .catalogo {
+    background: #fff;
+  }
+
+  .producto {
+    background: #fafafa;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .producto img {
+    width: 80px;
+    height: 80px;
+    border-radius: 6px;
+    object-fit: cover;
+  }
+
+  footer {
+    background: #9C27B0;
+    color: white;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <h1>CtStore</h1>
+  <p>Proveedor: CtStore</p>
+</header>
+
+<!-- SECTION CON DOS ARTICLES -->
+<section>
+  <article>
+    <h2>Primer Artículo</h2>
+    <p>Texto de ejemplo dentro del primer artículo con fondo azul.</p>
+  </article>
+
+  <article>
+    <h2>Segundo Artículo</h2>
+    <p>Este artículo tiene una imagen de fondo en lugar de color.</p>
+  </article>
+</section>
+
+<!-- SECCIÓN DE ENLACES -->
+<section class="enlaces">
+  <h3>Sitios de Interés</h3>
+  <a href="https://www.google.com" target="_blank">Google</a>
+  <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+  <a href="https://developer.mozilla.org" target="_blank">MDN</a>
+  <a href="https://github.com" target="_blank">GitHub</a>
+  <a href="https://www.mozilla.org" target="_blank">Mozilla</a>
+</section>
+
+<!-- CATÁLOGO DE EQUIPO DE CÓMPUTO -->
+<section class="catalogo">
+  <h2>Catálogo de Computo</h2>
+  <h3>Alumno: Diego Ivan Inostroza Gonzalez</h3>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/dTf1tRW1XkVaULb5XziWTBXZPRWKhjPh-Ak8WkrUYBs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzg1/NjY3Mi1NTEE5NDky/MjcwODI4Ml8xMDIw/MjUtRi53ZWJw" alt="Laptop">
+    <div><b>Laptop HP</b> - $12,500</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/6a0djuCDEn5gwoNVmfXwNApBX7_rvPGzuG_EYE3KXis/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c3RhcnRlY2guY29t/LmJkL2ltYWdlL2Nh/Y2hlL2NhdGFsb2cv/bW91c2UvbG9naXRl/Y2gvbTI0MC9tMjQw/LTAyLTIyOHgyMjgu/d2VicA" alt="Mouse">
+    <div><b>Mouse Logitech</b> - $350</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/beP5vs7OC7Uuw5dX5dFwFsyUR4oWK98S6jBKo5eU9BU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/Xzg0NDI0OS1NTFU3/OTMzOTI0NDM2N18w/OTIwMjQtVi53ZWJw" alt="Monitor">
+    <div><b>Monitor Samsung</b> - $3,200</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/kkzu_1nB7jBK1J-O3Vnl5w9MEuRbzrt2SV1FNq5sts0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/XzYwMzkwMi1NTEE4/MDA1MzU0MzUwNF8x/MDIwMjQtVi53ZWJw" alt="Teclado">
+    <div><b>Teclado Redragon RGB</b> - $1,200</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/ZQVV7vKvPHQsdZ--3JyAe1tGXofxHxA0ptlNB-qciRg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zb3Vu/ZHMubXgvY2RuL3No/b3AvZmlsZXMvNzQw/NjE3MzA5ODI5XzIu/anBnP3Y9MTcyNjcw/MDU5MCZ3aWR0aD0x/MDgw" alt="Memoria USB">
+    <div><b>Memoria USB 64GB</b> - $250</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/T6iI93Hvp5G3tTEFedOVLFEEJUR13qnyG6lwqCq1FGU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5mYWxhYmVsbGEu/Y29tLnBlL2ZhbGFi/ZWxsYVBFLzE0ODY1/Mjc5MV8wMS93aWR0/aD0yNDAsaGVpZ2h0/PTI0MCxxdWFsaXR5/PTcwLGZvcm1hdD13/ZWJwLGZpdD1wYWQ" alt="Audífonos">
+    <div><b>Audífonos Sony</b> - $800</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/jvDC1_4u9Oe2GFa5dP3ATuGjAbCAwAN-Dg0um6DB_bo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5mYWxhYmVsbGEu/Y29tL2ZhbGFiZWxs/YUNMLzE0MjY0ODI1/M18wMS93aWR0aD0y/NDAsaGVpZ2h0PTI0/MCxxdWFsaXR5PTcw/LGZvcm1hdD13ZWJw/LGZpdD1wYWQ" alt="Disco Duro">
+    <div><b>Disco Duro 1TB</b> - $900</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/HAowAJnVRBBy0RYqPvuIozdNUezRkpuDsOyxclwfyNQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5mYWxhYmVsbGEu/Y29tLnBlL2ZhbGFi/ZWxsYVBFLzIxMTM1/MTUyXzEvd2lkdGg9/MjQwLGhlaWdodD0y/NDAscXVhbGl0eT03/MCxmb3JtYXQ9d2Vi/cCxmaXQ9cGFk" alt="Impresora">
+    <div><b>Impresora Epson</b> - $4,500</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/_YAGrs6Sa803PDrRGtqvk6KjV2vZeQ7YYZwjzUjEqEU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Y25ldC5jb20vYS9p/bWcvcmVzaXplL2Vl/NmNiZDI0MGU5ODBh/Yzg2NGQ0MmFjNjY2/YTc2YmQwZTIxM2Ni/ZjgvaHViLzIwMTUv/MTAvMTMvZjBkM2Rl/NjMtOWUzZi00M2Zh/LWJkYWYtZmNkZDRi/NmM2NTE1L3RwLWxp/bmstdGwtd3I4NDFu/LXdpcmVsZXNzLW4t/cm91dGVyLTE0NDkt/MDA1LmpwZz9hdXRv/PXdlYnAmd2lkdGg9/MTIwMA" alt="Router">
+    <div><b>Router TP-Link</b> - $750</div>
+  </article>
+
+  <article class="producto">
+    <img src="https://imgs.search.brave.com/2BCeXGr7EjYeS983RTt_dmgbZ8FqUZLmFb6Mrki5sTY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wcm9k/LWFwaS5tZWRpYWV4/cGVydC5wbC9hcGkv/aW1hZ2VzL2dhbGxl/cnlfNTAwXzUwMC90/aHVtYm5haWxzL2lt/YWdlcy83Ny83Nzcz/MjAxL1RhYmxldC1T/QU1TVU5HLUdhbGF4/eS1UYWItQTktUGx1/cy1TemFyeS0xLmpw/Zw" alt="Tablet">
+    <div><b>Tablet Samsung</b> - $6,800</div>
+  </article>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© <script>document.write(new Date().getFullYear());</script> - Programación Web</p>
+</footer>
+
+</body>
+</html>
